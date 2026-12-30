@@ -24,7 +24,7 @@ musicToggle.addEventListener("click", async () => {
       musicToggle.innerHTML = "♫ <span>Pause music</span>";
       musicToggle.setAttribute("aria-label", "Pause wedding music");
     } catch (e) {
-      alert("Please add your authorised wedding music recording at assets/audio/wedding-song.mp3, then refresh the page.");
+      alert("Please add your authorised wedding music recording at assets/audio/dandelions-authorised.mp3, then refresh the page.");
     }
   } else {
     music.pause();
@@ -33,7 +33,7 @@ musicToggle.addEventListener("click", async () => {
   }
 });
 
-const weddingDate = new Date("2027-02-27T10:00:00+01:00").getTime();
+const weddingDate = new Date("2027-02-27T09:00:00+01:00").getTime();
 function updateCountdown() {
   const remaining = weddingDate - Date.now();
   if (remaining <= 0) {
@@ -49,7 +49,7 @@ updateCountdown();
 setInterval(updateCountdown, 1000);
 
 // Paste the public Google Forms URL between the quotation marks below.
-const RSVP_FORM_URL = "";
+const RSVP_FORM_URL = "https://forms.gle/9Ckxf3zv4rYomgEd7";
 const rsvpLink = document.getElementById("rsvpLink");
 if (RSVP_FORM_URL) {
   rsvpLink.href = RSVP_FORM_URL;
