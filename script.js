@@ -24,7 +24,7 @@ musicToggle.addEventListener("click", async () => {
       musicToggle.innerHTML = "♫ <span>Pause music</span>";
       musicToggle.setAttribute("aria-label", "Pause wedding music");
     } catch (e) {
-      alert("Please add your authorised wedding music recording at assets/audio/dandelions-authorised.mp3, then refresh the page.");
+      alert("The wedding music could not be played. Please check your connection and try again.");
     }
   } else {
     music.pause();
