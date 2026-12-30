@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#5b1829">
+  <meta name="description" content="Jemmy and Josy invite you to share in their wedding day on 27 February 2027.">
+  <title>Jemmy &amp; Josy | Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <audio id="weddingMusic" loop preload="none">
+    <source src="assets/audio/wedding-song.mp3" type="audio/mpeg">
+  </audio>
+  <button class="music-toggle" id="musicToggle" type="button" aria-label="Play wedding music">♫ <span>Play music</span></button>
+
+  <main>
+    <section class="envelope-screen" id="envelopeScreen">
+      <div class="intro-copy">
+        <p class="eyebrow">A joyful occasion</p>
+        <h1>You're invited</h1>
+        <p class="intro-sub">A special day, shared with the people we love.</p>
+      </div>
+      <button class="envelope" id="openEnvelope" type="button" aria-label="Open the wedding invitation">
+        <span class="envelope-back"></span>
+        <span class="letter-peek"><span>J <i>&amp;</i> J</span></span>
+        <span class="envelope-front"></span>
+        <span class="envelope-flap"></span>
+        <span class="wax-seal">J<span>&amp;</span>J</span>
+      </button>
+      <p class="tap-hint">Tap the seal to open your invitation</p>
+      <p class="tiny-note">Jemmy &amp; Josy · 27 February 2027</p>
+    </section>
+
+    <div class="site-content hidden" id="siteContent">
+      <header class="hero">
+        <div class="hero-frame">
+          <p class="eyebrow light">Together with their families</p>
+          <p class="hero-small">joyfully invite you to celebrate</p>
+          <h1>Jemmy <em>&amp;</em> Josy</h1>
+          <div class="gold-rule"></div>
+          <p class="hero-date">SATURDAY · 27 FEBRUARY 2027</p>
+          <p class="hero-venue">Hanging Gardens Event Center<br>Lugbe, Abuja</p>
+          <a class="outline-button" href="#invitation">Read the invitation</a>
+        </div>
+      </header>
+
+      <section class="section invitation-section" id="invitation">
+        <p class="eyebrow">A promise made with love</p>
+        <h2>You're warmly invited</h2>
+        <div class="ornament">✧</div>
+        <p class="body-copy">With gratitude to Jehovah and joy in our hearts,</p>
+        <h3 class="couple-script">Jemmy &amp; Josy</h3>
+        <p class="body-copy">invite you to join them as they celebrate their marriage and begin this new chapter together.</p>
+        <div class="date-panel">
+          <span>Saturday</span>
+          <strong>27</strong>
+          <span>February · 2027</span>
+        </div>
+        <p class="body-copy">We would be delighted to share this happy occasion with you.</p>
+      </section>
+
+      <section class="section details-section">
+        <p class="eyebrow light">The celebration</p>
+        <h2>Wedding details</h2>
+        <div class="detail-card">
+          <span class="detail-icon">◇</span>
+          <h3>Wedding ceremony</h3>
+          <p>Kingdom Hall / White wedding details to be confirmed</p>
+          <p class="muted">Please check the final programme for the ceremony venue and time.</p>
+        </div>
+        <div class="detail-card">
+          <span class="detail-icon">✧</span>
+          <h3>Reception</h3>
+          <p>Hanging Gardens Event Center</p>
+          <p>Lugbe, Abuja</p>
+          <a class="text-link" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Hanging+Gardens+Event+Center+Lugbe+Abuja">View location on Google Maps ↗</a>
+        </div>
+        <div class="countdown" aria-live="polite">
+          <p class="eyebrow light">Counting down to our day</p>
+          <div class="count-grid">
+            <div><strong id="days">—</strong><span>Days</span></div>
+            <div><strong id="hours">—</strong><span>Hours</span></div>
+            <div><strong id="minutes">—</strong><span>Minutes</span></div>
+            <div><strong id="seconds">—</strong><span>Seconds</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section programme-section">
+        <p class="eyebrow">The day's moments</p>
+        <h2>Programme of events</h2>
+        <p class="muted">The confirmed times and order will be added once supplied.</p>
+        <div class="timeline">
+          <div class="timeline-item"><span class="timeline-dot"></span><div><h3>Wedding ceremony</h3><p>Kingdom Hall ceremony / white wedding — time to be announced.</p></div></div>
+          <div class="timeline-item"><span class="timeline-dot"></span><div><h3>Reception</h3><p>Hanging Gardens Event Center, Lugbe, Abuja.</p></div></div>
+          <div class="timeline-item"><span class="timeline-dot"></span><div><h3>Celebration</h3><p>More programme details coming soon.</p></div></div>
+        </div>
+      </section>
+
+      <section class="section gallery-section">
+        <p class="eyebrow light">A few favourite moments</p>
+        <h2>Our memories</h2>
+        <p class="muted light-muted">A little glimpse of our journey together.</p>
+        <div class="gallery">
+          <img src="assets/photos/photo-1.jpg" alt="Jemmy and Josy photograph one" onerror="this.src='https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=900&q=80'">
+          <img src="assets/photos/photo-2.jpg" alt="Jemmy and Josy photograph two" onerror="this.src='https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80'">
+          <img src="assets/photos/photo-3.jpg" alt="Jemmy and Josy photograph three" onerror="this.src='https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=900&q=80'">
+        </div>
+        <p class="tiny-note light-muted">Replace these sample images with the couple's own photographs before sharing.</p>
+      </section>
+
+      <section class="section rsvp-section" id="rsvp">
+        <p class="eyebrow">Kindly let us know</p>
+        <h2>RSVP</h2>
+        <p class="body-copy">Your response will help us prepare to welcome you.</p>
+        <div class="rsvp-box">
+          <p><strong>Please add your Google Forms RSVP link here.</strong></p>
+          <p class="muted">The button below is a placeholder until the form is created.</p>
+          <a class="solid-button" id="rsvpLink" href="#" target="_blank" rel="noopener">Confirm attendance</a>
+        </div>
+      </section>
+
+      <footer>
+        <div class="footer-monogram">J <span>&amp;</span> J</div>
+        <p>With love, Jemmy &amp; Josy</p>
+        <p class="tiny-note">27 February 2027 · Abuja, Nigeria</p>
+      </footer>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
